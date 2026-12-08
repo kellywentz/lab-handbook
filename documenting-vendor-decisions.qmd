@@ -1,0 +1,19 @@
+# Documenting Vendor Decisions {#sec-documenting-vendor-decisions}
+
+## Review Cadence {#sec-review-cadence}
+
+- Set a recurring reminder tied to natural contract milestones (e.g., pilot-to-annual transitions, renewal dates, trial expirations) rather than an arbitrary calendar cadence.
+- Review checkpoints should answer:
+    - Is the current plan/seat count still right-sized for actual usage?
+    - Are there contract terms (discounts, clauses, add-ons) that need renegotiation before renewal?
+    - Has ownership of any administrative responsibilities (e.g., billing) changed hands?
+- Assign the reminder to the decision owner, not just the budget approver, so technical and financial context stay connected.
+
+## Suggested Checklist for New Vendor Engagements {#sec-suggested-checklist-for-vendor-engagements}
+
+- [ ] Identify a single decision owner for the vendor relationship.
+- [ ] Create one shared doc to track quotes, terms, and approvals.
+- [ ] Record each pricing or contract change with date and rationale.
+- [ ] Confirm Jason signs off on updates to pricing over $200/year.
+- [ ] Set a calendar reminder tied to the next contract milestone (pilot end, renewal, etc.).
+- [ ] Confirm seat counts and access still match current needs at each checkpoint.

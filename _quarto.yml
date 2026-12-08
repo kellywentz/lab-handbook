@@ -33,6 +33,8 @@ book:
       text: "Research Best Practices"
     - href: data-management-plan.qmd
       text: "Data Management Plan"
+    - href: documenting-vendor-decisions.qmd
+      text: "Documenting Vendor Decisions"
     - offboarding.qmd
 
 bibliography: references.bib
